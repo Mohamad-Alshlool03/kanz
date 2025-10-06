@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="كتالوج المواد الدراسية في منصة كنز العلم - تصفح جميع المواد المتاحة لكل المراحل">
+    <meta name="keywords" content="كنز العلم، مواد دراسية، كتالوج، ثانوية، توجيهي">
+    <meta name="author" content="كنز العلم">
+    <title>المواد الدراسية - كنز العلم</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/cover/kanz.jpg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo-section">
+        <img src="assets/cover/kanz.jpg" alt="كنز العلم" class="logo">
+        <div class="brand-info">
+          <h1>كنز العلم</h1>
+          <p>منصة تعليمية لكل المراحل</p>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <ul class="menu-list">
+          <li class="nav-item dropdown">
+            <button class="dropbtn" type="button">البرامج</button>
+            <div class="dropmenu">
+              <a href="courses.html?stage=primary">الأساسية</a>
+              <a href="courses.html?stage=secondary">الثانوية</a>
+              <a href="courses.html?stage=university">الجامعية</a>
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <button class="dropbtn" type="button">المعلمون</button>
+            <div class="dropmenu">
+              <a href="teacher.html">قائمة المعلمين</a>
+              <a href="summaries.html">ملخصات</a>
+              <a href="worksheets.html">أوراق عمل</a>
+              <a href="dossiers.html">دوسيات</a>
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <button class="dropbtn" type="button">المحتوى</button>
+            <div class="dropmenu">
+              <a href="past-exams.html">امتحانات سابقة</a>
+              <a href="suggestions.html">أسئلة مقترحة</a>
+              <a href="e-exams.html">اختبارات إلكترونية</a>
+            </div>
+          </li>
+
+          <li class="nav-item"><a class="dropbtn" href="news.html">أخبار</a></li>
+          <li class="nav-item"><a class="dropbtn" href="contact.html">معلومات التواصل</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-toggle">☰</button>
+    </div>
+  </div>
+</header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="hero" style="padding: 2rem 0;">
+            <div class="container">
+                <h1>المواد الدراسية</h1>
+                <p>تصفح جميع المواد المتاحة واختر ما يناسبك</p>
+            </div>
+        </section>
+
+        <!-- Filters Section -->
+        <section class="filters">
+            <div class="container">
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label for="stage">المرحلة</label>
+                        <select name="stage" id="stage">
+                            <option value="">الكل</option>
+                            <option value="primary">الأساسية</option>
+                            <option value="secondary">الثانوية</option>
+                            <option value="university">الجامعية</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="grade">الصف</label>
+                        <select name="grade" id="grade">
+                            <option value="">الكل</option>
+                            <option value="11">الحادي عشر</option>
+                            <option value="12">الثاني عشر</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="subject">المادة</label>
+                        <select name="subject" id="subject">
+                            <option value="">الكل</option>
+                            <option value="financial">الثقافة المالية</option>
+                            <option value="digital">المهارات الرقمية</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="term">الفصل</label>
+                        <select name="term" id="term">
+                            <option value="">الكل</option>
+                            <option value="first">الفصل الأول</option>
+                            <option value="second">الفصل الثاني</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Grid -->
+        <section class="courses">
+            <div class="container">
+                <div class="courses-grid">
+                    <!-- الثقافة المالية - الحادي عشر -->
+                    <div class="course-card" data-stage="secondary" data-grade="11" data-subject="financial" data-term="first">
+                        <img src="assets/cover/malia.jpg" alt="الثقافة المالية">
+                        <div class="course-card-content">
+                            <h3>الثقافة المالية</h3>
+                            <p>أساسيات المحاسبة والمالية للصف الحادي عشر - الفصل الأول</p>
+                            <div class="course-tags">
+                                <span class="tag">ثانوية</span>
+                                <span class="tag">الحادي عشر</span>
+                                <span class="tag">الفصل الأول</span>
+                            </div>
+                            <a href="course-financial.html" class="btn btn-primary">الدخول</a>
+                        </div>
+                    </div>
+
+                    <!-- الثقافة المالية - الثاني عشر -->
+                    <div class="course-card" data-stage="secondary" data-grade="12" data-subject="financial" data-term="first">
+                        <img src="assets/cover/malia.jpg" alt="الثقافة المالية">
+                        <div class="course-card-content">
+                            <h3>الثقافة المالية</h3>
+                            <p>الثقافة المالية المتقدمة للصف الثاني عشر - الفصل الأول</p>
+                            <div class="course-tags">
+                                <span class="tag">ثانوية</span>
+                                <span class="tag">الثاني عشر</span>
+                                <span class="tag">الفصل الأول</span>
+                            </div>
+                            <a href="course-financial.html" class="btn btn-primary">الدخول</a>
+                        </div>
+                    </div>
+
+                    <!-- المهارات الرقمية - الحادي عشر -->
+                    <div class="course-card" data-stage="secondary" data-grade="11" data-subject="digital" data-term="first">
+                        <img src="assets/cover/digital_skills.jpg" alt="المهارات الرقمية">
+                        <div class="course-card-content">
+                            <h3>المهارات الرقمية</h3>
+                            <p>تطوير المهارات التقنية للصف الحادي عشر - الفصل الأول</p>
+                            <div class="course-tags">
+                                <span class="tag">ثانوية</span>
+                                <span class="tag">الحادي عشر</span>
+                                <span class="tag">الفصل الأول</span>
+                            </div>
+                            <a href="course-digital.html" class="btn btn-primary">الدخول</a>
+                        </div>
+                    </div>
+
+                    <!-- المهارات الرقمية - الثاني عشر -->
+                    <div class="course-card" data-stage="secondary" data-grade="12" data-subject="digital" data-term="first">
+                        <img src="assets/cover/digital_skills.jpg" alt="المهارات الرقمية">
+                        <div class="course-card-content">
+                            <h3>المهارات الرقمية</h3>
+                            <p>المهارات الرقمية المتقدمة للصف الثاني عشر - الفصل الأول</p>
+                            <div class="course-tags">
+                                <span class="tag">ثانوية</span>
+                                <span class="tag">الثاني عشر</span>
+                                <span class="tag">الفصل الأول</span>
+                            </div>
+                            <a href="course-digital.html" class="btn btn-primary">الدخول</a>
+                        </div>
+                    </div>
+
+                    <!-- الثقافة المالية - الفصل الثاني -->
+                    <div class="course-card" data-stage="secondary" data-grade="12" data-subject="financial" data-term="second">
+                        <img src="assets/cover/malia.jpg" alt="الثقافة المالية">
+                        <div class="course-card-content">
+                            <h3>الثقافة المالية</h3>
+                            <p>الثقافة المالية للصف الثاني عشر - الفصل الثاني</p>
+                            <div class="course-tags">
+                                <span class="tag">ثانوية</span>
+                                <span class="tag">الثاني عشر</span>
+                                <span class="tag">الفصل الثاني</span>
+                            </div>
+                            <a href="course-financial.html" class="btn btn-primary">الدخول</a>
+                        </div>
+                    </div>
+
+                    <!-- المهارات الرقمية - الفصل الثاني -->
+                    <div class="course-card" data-stage="secondary" data-grade="12" data-subject="digital" data-term="second">
+                        <img src="assets/cover/digital_skills.jpg" alt="المهارات الرقمية">
+                        <div class="course-card-content">
+                            <h3>المهارات الرقمية</h3>
+                            <p>المهارات الرقمية للصف الثاني عشر - الفصل الثاني</p>
+                            <div class="course-tags">
+                                <span class="tag">ثانوية</span>
+                                <span class="tag">الثاني عشر</span>
+                                <span class="tag">الفصل الثاني</span>
+                            </div>
+                            <a href="course-digital.html" class="btn btn-primary">الدخول</a>
+                        </div>
+                    </div>
+
+                    <!-- أساسية - مثال -->
+                    <div class="course-card" data-stage="primary" data-grade="10" data-subject="math" data-term="first">
+                        <img src="assets/cover/kanz.jpg" alt="الرياضيات">
+                        <div class="course-card-content">
+                            <h3>الرياضيات</h3>
+                            <p>الرياضيات للصف العاشر - الفصل الأول</p>
+                            <div class="course-tags">
+                                <span class="tag">أساسية</span>
+                                <span class="tag">العاشر</span>
+                                <span class="tag">الفصل الأول</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">قريباً</a>
+                        </div>
+                    </div>
+
+                    <!-- جامعية - مثال -->
+                    <div class="course-card" data-stage="university" data-grade="1" data-subject="programming" data-term="first">
+                        <img src="assets/cover/kanz.jpg" alt="البرمجة">
+                        <div class="course-card-content">
+                            <h3>مقدمة في البرمجة</h3>
+                            <p>أساسيات البرمجة للسنة الأولى الجامعية</p>
+                            <div class="course-tags">
+                                <span class="tag">جامعية</span>
+                                <span class="tag">السنة الأولى</span>
+                                <span class="tag">الفصل الأول</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">قريباً</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="assets/cover/kanz.jpg" alt="كنز العلم" style="width: 60px; height: 60px; border-radius: 8px; margin-bottom: 1rem;">
+                    <h3>كنز العلم</h3>
+                    <p>المنصة الأشمل لجميع المراحل الدراسية.</p>
+                    <div class="footer-social">
+                        <a href="https://web.facebook.com/asalaltamuz2019" class="btn fb" target="_blank">فيسبوك 1</a>
+                        <a href="https://web.facebook.com/profile.php?id=100070253529142" class="btn fb" target="_blank">فيسبوك 2</a>
+                        <a href="https://www.youtube.com/@TeacherMohammadahmadalshloul" class="btn yt" target="_blank">يوتيوب</a>
+                        <a href="https://wa.me/962790245645" class="btn wa" target="_blank">واتساب</a>
+                        <a href="https://www.google.com/maps?q=32.5342972,35.8473561&z=17&hl=en" class="btn loc" target="_blank">الموقع</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>الدورات</h3>
+                    <ul>
+                        <li><a href="courses.html?stage=primary">المرحلة الأساسية</a></li>
+                        <li><a href="courses.html?stage=secondary">المرحلة الثانوية</a></li>
+                        <li><a href="courses.html?stage=university">المرحلة الجامعية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="teacher.html">المعلمون</a></li>
+                        <li><a href="summaries.html">ملخصات</a></li>
+                        <li><a href="worksheets.html">أوراق عمل</a></li>
+                        <li><a href="past-exams.html">امتحانات سابقة</a></li>
+                        <li><a href="suggestions.html">أسئلة مقترحة</a></li>
+                        <li><a href="e-exams.html">اختبارات إلكترونية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><a href="contact.html">معلومات التواصل</a></li>
+                        <li><a href="news.html">آخر الأخبار</a></li>
+                        <li><a href="https://wa.me/962790245645" target="_blank">الدعم الفني</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>تطوير: <a href="https://wa.me/962790986908" target="_blank">Mohamad Khaled Al-Shlool</a></p>
+                <p>&copy; 2024 كنز العلم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="صفحة الأستاذ محمد احمد الشلول - مدرس الثقافة المالية والمهارات الرقمية في منصة كنز العلم">
+    <meta name="keywords" content="محمد احمد الشلول، مدرس، ثقافة مالية، مهارات رقمية، كنز العلم">
+    <meta name="author" content="كنز العلم">
+    <title>الأستاذ محمد احمد الشلول - كنز العلم</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/cover/kanz.jpg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo-section">
+        <img src="assets/cover/kanz.jpg" alt="كنز العلم" class="logo">
+        <div class="brand-info">
+          <h1>كنز العلم</h1>
+          <p>منصة تعليمية لكل المراحل</p>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <ul class="menu-list">
+          <li class="nav-item dropdown">
+            <button class="dropbtn" type="button">البرامج</button>
+            <div class="dropmenu">
+              <a href="courses.html?stage=primary">الأساسية</a>
+              <a href="courses.html?stage=secondary">الثانوية</a>
+              <a href="courses.html?stage=university">الجامعية</a>
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <button class="dropbtn" type="button">المعلمون</button>
+            <div class="dropmenu">
+              <a href="teacher.html">قائمة المعلمين</a>
+              <a href="summaries.html">ملخصات</a>
+              <a href="worksheets.html">أوراق عمل</a>
+              <a href="dossiers.html">دوسيات</a>
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <button class="dropbtn" type="button">المحتوى</button>
+            <div class="dropmenu">
+              <a href="past-exams.html">امتحانات سابقة</a>
+              <a href="suggestions.html">أسئلة مقترحة</a>
+              <a href="e-exams.html">اختبارات إلكترونية</a>
+            </div>
+          </li>
+
+          <li class="nav-item"><a class="dropbtn" href="news.html">أخبار</a></li>
+          <li class="nav-item"><a class="dropbtn" href="contact.html">معلومات التواصل</a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-toggle">☰</button>
+    </div>
+  </div>
+</header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Teacher Banner -->
+        <section class="teacher-banner-section">
+            <div class="container">
+                <img src="assets/cover/teacher.jpg" alt="الأستاذ محمد احمد الشلول" class="teacher-banner">
+            </div>
+        </section>
+
+        <!-- Teacher Info -->
+        <section class="teacher-info-section">
+            <div class="container">
+                <div class="teacher-info">
+                    <img src="assets/cover/teacher.jpg" alt="الأستاذ محمد احمد الشلول" class="teacher-avatar">
+                    <h2>الأستاذ محمد احمد الشلول</h2>
+                    <p>مدرس متميز في الثقافة المالية والمهارات الرقمية</p>
+                    
+                    <div class="teacher-badges">
+                        <span class="badge">خبرة طويلة</span>
+                        <span class="badge">سلايدات تعليمية</span>
+                        <span class="badge">اختبارات شاملة</span>
+                    </div>
+                    
+                    <div class="teacher-actions">
+                        <a href="course-financial.html" class="btn btn-primary">الثقافة المالية</a>
+                        <a href="course-digital.html" class="btn btn-primary">المهارات الرقمية</a>
+                        <a href="https://wa.me/962790245645" class="btn wa" target="_blank">واتساب</a>
+                        <a href="https://web.facebook.com/asalaltamuz2019" class="btn fb" target="_blank">فيسبوك 1</a>
+                        <a href="https://web.facebook.com/profile.php?id=100070253529142" class="btn fb" target="_blank">فيسبوك 2</a>
+                        <a href="https://www.youtube.com/@TeacherMohammadahmadalshloul" class="btn yt" target="_blank">يوتيوب</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teacher Files Section -->
+        <section class="teacher-files">
+            <div class="container">
+                <h2>ملفات المعلمين</h2>
+                <p>الوصول إلى المواد التعليمية والسلايدات والدوسيات والاختبارات</p>
+                
+                <div class="files-grid">
+                    <!-- Slides Section -->
+                    <div class="card">
+                        <h3>السلايدات التعليمية</h3>
+                        <p>شرائح PowerPoint لجميع الدروس والمواد</p>
+                        <div class="file-list">
+                            <div class="file-item">
+                                <span>سلايدات الثقافة المالية - الوحدة 1</span>
+                                <button class="btn btn-secondary" onclick="showPdf('assets/slides/financial/u1-1.pdf', 'سلايدات الثقافة المالية - الوحدة 1')">عرض</button>
+                            </div>
+                            <div class="file-item">
+                                <span>سلايدات الثقافة المالية - الوحدة 2</span>
+                                <button class="btn btn-secondary" onclick="showPdf('assets/slides/financial/u2-1.pdf', 'سلايدات الثقافة المالية - الوحدة 2')">عرض</button>
+                            </div>
+                            <div class="file-item">
+                                <span>سلايدات المهارات الرقمية - الوحدة 1</span>
+                                <button class="btn btn-secondary" onclick="showPdf('assets/slides/digital/u1-1.pdf', 'سلايدات المهارات الرقمية - الوحدة 1')">عرض</button>
+                            </div>
+                            <div class="file-item">
+                                <span>سلايدات المهارات الرقمية - الوحدة 2</span>
+                                <button class="btn btn-secondary" onclick="showPdf('assets/slides/digital/u2-1.pdf', 'سلايدات المهارات الرقمية - الوحدة 2')">عرض</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Documents Section -->
+                    <div class="card">
+                        <h3>الدوسيات والملفات</h3>
+                        <p>ملفات PDF وWord للمواد الدراسية المختلفة</p>
+                        <div class="file-list">
+                            <div class="file-item">
+                                <span>دوسية الثقافة المالية الشاملة</span>
+                                <button class="btn btn-secondary">تحميل</button>
+                            </div>
+                            <div class="file-item">
+                                <span>دوسية المهارات الرقمية المتكاملة</span>
+                                <button class="btn btn-secondary">تحميل</button>
+                            </div>
+                            <div class="file-item">
+                                <span>ملخصات مهمة للاختبارات</span>
+                                <button class="btn btn-secondary">تحميل</button>
+                            </div>
+                            <div class="file-item">
+                                <span>مراجعات نهائية للتوجيهي</span>
+                                <button class="btn btn-secondary">تحميل</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exams Section -->
+                    <div class="card">
+                        <h3>الاختبارات والنماذج</h3>
+                        <p>نماذج اختبارات وأسئلة متنوعة مع الحلول</p>
+                        <div class="file-list">
+                            <div class="file-item">
+                                <span>نموذج اختبار الثقافة المالية 1</span>
+                                <button class="btn btn-secondary">عرض</button>
+                            </div>
+                            <div class="file-item">
+                                <span>نموذج اختبار الثقافة المالية 2</span>
+                                <button class="btn btn-secondary">عرض</button>
+                            </div>
+                            <div class="file-item">
+                                <span>نموذج اختبار المهارات الرقمية 1</span>
+                                <button class="btn btn-secondary">عرض</button>
+                            </div>
+                            <div class="file-item">
+                                <span>بنك الأسئلة الشامل</span>
+                                <button class="btn btn-secondary">عرض</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PDF Modal -->
+    <div id="pdfModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">عرض الملف</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe class="viewer-frame" src=""></iframe>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" onclick="downloadPdf(document.querySelector('.viewer-frame').src)">تحميل</button>
+                <button class="btn btn-secondary" onclick="openPdfInNewTab(document.querySelector('.viewer-frame').src)">فتح تبويب جديد</button>
+                <button class="btn btn-secondary" onclick="openPdfFullscreen(document.querySelector('.viewer-frame').src)">ملء الشاشة</button>
+                <button class="btn btn-primary" onclick="closeModal()">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="assets/cover/kanz.jpg" alt="كنز العلم" style="width: 60px; height: 60px; border-radius: 8px; margin-bottom: 1rem;">
+                    <h3>كنز العلم</h3>
+                    <p>المنصة الأشمل لجميع المراحل الدراسية.</p>
+                    <div class="footer-social">
+                        <a href="https://web.facebook.com/asalaltamuz2019" class="btn fb" target="_blank">فيسبوك 1</a>
+                        <a href="https://web.facebook.com/profile.php?id=100070253529142" class="btn fb" target="_blank">فيسبوك 2</a>
+                        <a href="https://www.youtube.com/@TeacherMohammadahmadalshloul" class="btn yt" target="_blank">يوتيوب</a>
+                        <a href="https://wa.me/962790245645" class="btn wa" target="_blank">واتساب</a>
+                        <a href="https://www.google.com/maps?q=32.5342972,35.8473561&z=17&hl=en" class="btn loc" target="_blank">الموقع</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>الدورات</h3>
+                    <ul>
+                        <li><a href="courses.html?stage=primary">المرحلة الأساسية</a></li>
+                        <li><a href="courses.html?stage=secondary">المرحلة الثانوية</a></li>
+                        <li><a href="courses.html?stage=university">المرحلة الجامعية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="teacher.html">المعلمون</a></li>
+                        <li><a href="summaries.html">ملخصات</a></li>
+                        <li><a href="worksheets.html">أوراق عمل</a></li>
+                        <li><a href="past-exams.html">امتحانات سابقة</a></li>
+                        <li><a href="suggestions.html">أسئلة مقترحة</a></li>
+                        <li><a href="e-exams.html">اختبارات إلكترونية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><a href="contact.html">معلومات التواصل</a></li>
+                        <li><a href="news.html">آخر الأخبار</a></li>
+                        <li><a href="https://wa.me/962790245645" target="_blank">الدعم الفني</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>تطوير: <a href="https://wa.me/962790986908" target="_blank">Mohamad Khaled Al-Shlool</a></p>
+                <p>&copy; 2024 كنز العلم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/app.js"></script>
+    
+    <style>
+        .files-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .file-list {
+            margin-top: 1rem;
+        }
+        
+        .file-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            transition: var(--transition);
+        }
+        
+        .file-item:hover {
+            background: rgba(212, 175, 55, 0.05);
+        }
+        
+        .file-item:last-child {
+            border-bottom: none;
+        }
+        
+        .teacher-banner-section {
+            padding: 2rem 0;
+        }
+        
+        .teacher-info-section {
+            padding: 2rem 0;
+        }
+        
+        .teacher-files {
+            padding: 3rem 0;
+        }
+    </style>
+</body>
+</html>
